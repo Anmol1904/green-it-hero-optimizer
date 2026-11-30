@@ -1,0 +1,2 @@
+Pillow>=11.3  # native AVIF encoding
+# On older Pillow builds instead: pillow-avif-plugin>=1.4
