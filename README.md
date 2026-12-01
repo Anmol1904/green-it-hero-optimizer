@@ -56,3 +56,7 @@ Never commit API keys or `auth.json`.
 
 ## Licence
 MIT - see `LICENSE`.
+
+## Rebuilding the "before" page
+
+`python3 make_before.py PAGE.html` writes `PAGE-before.html`: the original `<img>` back in place of the `<picture>` and the added CSS rule removed. Measure both in one session.
